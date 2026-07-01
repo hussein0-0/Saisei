@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Anta';
+  src: url('/fonts/Anta-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ubuntu';
+  src: url('/fonts/Ubuntu-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ubuntu';
+  src: url('/fonts/Ubuntu-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ubuntu';
+  src: url('/fonts/Ubuntu-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  src: url('/fonts/Unbounded-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  src: url('/fonts/Unbounded-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+
+}
+@font-face {
+  font-family: 'Unbounded';
+  src: url('/fonts/Unbounded-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
+
+@theme {
+	--background-color: #061611;
+    --text-color: #F3F3F3;
+    --secondary-text-color: #818181;
+    --primary-color: #1B720C;
+    --secondary-color: #172822;
+
+    --font-anta: 'Anta', sans-serif;
+    --font-ubuntu: 'Ubuntu', sans-serif;
+    --font-unbounded: 'Unbounded', sans-serif;
+}
+
+@layer base{
+    html{
+        scroll-behavior: smooth;
+    }
+
+    body{
+        background-color: var(--background-color);
+        color: var(--text-color);
+        font-family: var(--font-ubuntu);
+
+    }
+}
